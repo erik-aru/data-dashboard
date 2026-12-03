@@ -67494,7 +67494,35 @@
     "       3. LAURA PIGOSSI / DARJA SEMENISTAJA \n\n",
     "       4. ABIGAIL RENCHELI / AYANA AKLI \n\n",
     "10:19  OOP in QUITO-125 appeared \u2605\n       https://www.wtatennis.com/tournament/1118/QUITO-125/2026/order-of-play\n\n",
-    "10:19  OOP in ANGERS-125 appeared \u2605\n       https://www.wtatennis.com/tournament/2056/ANGERS-125/2026/order-of-play\n\n"
+    "10:19  OOP in ANGERS-125 appeared \u2605\n       https://www.wtatennis.com/tournament/2056/ANGERS-125/2026/order-of-play\n\n",
+    "14:39  change in QUITO-125 DOUBLES \u2605   \n       https://www.wtatennis.com/tournament/1118/QUITO-125/2026/draws\n\n       Players added to the draw in QUITO-125 DOUBLES:    \n\n",
+    "       1. Miriana Tona / Marie Vogt \n",
+    "          Tona, M/Vogt, M\n\n",
+    "       Players removed from the draw in QUITO-125 DOUBLES:    \n\n",
+    "       1. Ipek Oz / Despina Papamichail \n\n",
+    "14:39  OOP in QUITO-125 appeared \u2605\n       https://www.wtatennis.com/tournament/1118/QUITO-125/2026/order-of-play\n\n",
+    "14:39  ANGERS-125 DOUBLES draw    \n       https://www.wtatennis.com/tournament/2056/ANGERS-125/2026/draws\n\n",
+    "       Players added to the draw in ANGERS-125 DOUBLES:    \n\n",
+    "       1. Estelle Cascino / Nicole Fossa Huergo \n",
+    "          Cascino, E/Fossa Huergo, N\n\n",
+    "       2. Sarah Iliev / Jenny Lim \n",
+    "          Iliev, S/Lim, J\n\n",
+    "       3. Lucija Ciric Bagaric / Angelica Moratelli \n",
+    "          Ciric Bagaric, L/Moratelli, A\n\n",
+    "       4. Weronika Falkowska / Sada Nahimana \n",
+    "          Falkowska, W/Nahimana, S\n\n",
+    "       5. Madeleine Brooks / Dalayna Hewitt \n",
+    "          Brooks, M/Hewitt, D\n\n",
+    "       6. Mina Hodzic / Min Liu \n",
+    "          Hodzic, M/Liu, M\n\n",
+    "       7. Elena Pridankina / Lara Salden \n",
+    "          Pridankina, E/Salden, L\n\n",
+    "       Players removed from the draw in ANGERS-125 DOUBLES:    \n\n",
+    "       1. ESTELLE CASCINO / NICOLE FOSSA HUERGO \n\n",
+    "       2. PEANGTARN PLIPUECH / MOMOKO KOBORI \n\n",
+    "       3. ANGELICA MORATELLI / LUCIJA CIRIC BAGARIC \n\n",
+    "       4. LARA SALDEN / ELENA PRIDANKINA \n\n",
+    "14:39  OOP in ANGERS-125 appeared \u2605\n       https://www.wtatennis.com/tournament/2056/ANGERS-125/2026/order-of-play\n\n"
   ],
   "sits": {
     "ROME": [
@@ -75777,7 +75805,7 @@
             "Daria Egorova / Julia Riera",
             "Varvara Lepchenko / Anastasia Zolotareva",
             "Ayana Akli / Abigail Rencheli",
-            "Ipek Oz / Despina Papamichail",
+            "Miriana Tona / Marie Vogt",
             "Tenika McGiffin / Alexandra Osborne",
             "Laura Pigossi / Darja Semenistaja"
           ]
@@ -75797,7 +75825,7 @@
           "players": []
         }
       ],
-      "2026-12-02"
+      "2026-12-03"
     ],
     "ANGERS-125": [
       [
@@ -75856,13 +75884,16 @@
       ],
       [
         2,
-        4,
+        7,
         {
           "players": [
-            "ESTELLE CASCINO / NICOLE FOSSA HUERGO",
-            "PEANGTARN PLIPUECH / MOMOKO KOBORI",
-            "ANGELICA MORATELLI / LUCIJA CIRIC BAGARIC",
-            "LARA SALDEN / ELENA PRIDANKINA"
+            "Estelle Cascino / Nicole Fossa Huergo",
+            "Sarah Iliev / Jenny Lim",
+            "Lucija Ciric Bagaric / Angelica Moratelli",
+            "Weronika Falkowska / Sada Nahimana",
+            "Madeleine Brooks / Dalayna Hewitt",
+            "Mina Hodzic / Min Liu",
+            "Elena Pridankina / Lara Salden"
           ]
         }
       ],
@@ -75880,7 +75911,7 @@
           "players": []
         }
       ],
-      "2026-12-02"
+      "2026-12-03"
     ],
     "LIMOGES-125": [
       [
@@ -82715,5 +82746,5 @@
       2056
     ]
   ],
-  "old_day": 2
+  "old_day": 3
 }
