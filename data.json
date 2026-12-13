@@ -67726,7 +67726,41 @@
     "       5. Marina Bassols Ribera \n\n",
     "       6. Aliona Bolsova \n\n",
     "       7. Anna Siskova \n\n",
-    "04:00  OOP in LIMOGES-125 appeared \u2605\n       https://www.wtatennis.com/tournament/1072/LIMOGES-125/2026/order-of-play\n\n"
+    "04:00  OOP in LIMOGES-125 appeared \u2605\n       https://www.wtatennis.com/tournament/1072/LIMOGES-125/2026/order-of-play\n\n",
+    "18:58  change in LIMOGES-125 SINGLES \u2605   \n       https://www.wtatennis.com/tournament/1072/LIMOGES-125/2026/draws\n\n",
+    "       Players added to the draw in LIMOGES-125 SINGLES:    \n\n",
+    "       1. Tina Smith \n",
+    "          Smith, T\n\n",
+    "       2. Aneta Kucmova \n",
+    "          Kucmova, A\n\n",
+    "       3. Aneta Laboutkova \n",
+    "          Laboutkova, A\n\n",
+    "       4. Liv Boulard \n",
+    "          Boulard, L\n\n",
+    "18:58  change in LIMOGES-125 DOUBLES \u2605   \n       https://www.wtatennis.com/tournament/1072/LIMOGES-125/2026/draws\n\n",
+    "       Players added to the draw in LIMOGES-125 DOUBLES:    \n\n",
+    "       1. Lucija Ciric Bagaric / Angelica Moratelli \n",
+    "          Ciric Bagaric, L/Moratelli, A\n\n",
+    "       2. Elsa Jacquemot / Jessika Ponchet \n",
+    "          Jacquemot, E/Ponchet, J\n\n",
+    "       3. Aneta Kucmova / Aneta Laboutkova \n",
+    "          Kucmova, A/Laboutkova, A\n\n",
+    "       4. Tamara Korpatsch / Emily Webley-Smith \n",
+    "          Korpatsch, T/Webley-Smith, E\n\n",
+    "       5. Jenny Lim / Amandine Monnot \n",
+    "          Lim, J/Monnot, A\n\n",
+    "       6. Madeleine Brooks / Lara Salden \n",
+    "          Brooks, M/Salden, L\n\n",
+    "       7. Julia Avdeeva / Polina Iatcenko \n",
+    "          Avdeeva, J/Iatcenko, P\n\n",
+    "       8. Weronika Falkowska / Isabelle Haverlag \n",
+    "          Falkowska, W/Haverlag, I\n\n",
+    "       Players removed from the draw in LIMOGES-125 DOUBLES:    \n\n",
+    "       1. MADELEINE BROOKS / LARA SALDEN \n\n",
+    "       2. ANETA LABOUTKOVA / ANETA KUCMOVA \n\n",
+    "       3. ISABELLE HAVERLAG / WERONIKA FALKOWSKA \n\n",
+    "       4. ANGELICA MORATELLI / LUCIJA CIRIC BAGARIC \n\n",
+    "18:58  OOP in LIMOGES-125 appeared \u2605\n       https://www.wtatennis.com/tournament/1072/LIMOGES-125/2026/order-of-play\n\n"
   ],
   "sits": {
     "ROME": [
@@ -76136,7 +76170,7 @@
       ],
       [
         1,
-        28,
+        32,
         {
           "players": [
             "Ekaterina Alexandrova",
@@ -76149,8 +76183,10 @@
             "Elsa Jacquemot",
             "Shuai Zhang",
             "Julia Avdeeva",
+            "Tina Smith",
             "Vendula Valdmannova",
             "Berfu Cengiz",
+            "Aneta Kucmova",
             "Jenny Lim",
             "Lucrezia Stefanini",
             "Joanna Garland",
@@ -76162,7 +76198,9 @@
             "Anna-Lena Friedsam",
             "Tamara Korpatsch",
             "Lisa Pigato",
+            "Aneta Laboutkova",
             "Mariam Bolkvadze",
+            "Liv Boulard",
             "Greet Minnen",
             "Gina Feistel",
             "Emma Lene",
@@ -76172,13 +76210,17 @@
       ],
       [
         2,
-        4,
+        8,
         {
           "players": [
-            "MADELEINE BROOKS / LARA SALDEN",
-            "ANETA LABOUTKOVA / ANETA KUCMOVA",
-            "ISABELLE HAVERLAG / WERONIKA FALKOWSKA",
-            "ANGELICA MORATELLI / LUCIJA CIRIC BAGARIC"
+            "Lucija Ciric Bagaric / Angelica Moratelli",
+            "Elsa Jacquemot / Jessika Ponchet",
+            "Aneta Kucmova / Aneta Laboutkova",
+            "Tamara Korpatsch / Emily Webley-Smith",
+            "Jenny Lim / Amandine Monnot",
+            "Madeleine Brooks / Lara Salden",
+            "Julia Avdeeva / Polina Iatcenko",
+            "Weronika Falkowska / Isabelle Haverlag"
           ]
         }
       ],
@@ -76196,7 +76238,7 @@
           "players": []
         }
       ],
-      "2026-12-13"
+      "2026-12-14"
     ],
     "UNITED-CUP": [
       [
