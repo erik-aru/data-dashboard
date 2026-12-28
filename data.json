@@ -1,5 +1,28 @@
 {
-  "kuits": {},
+  "kuits": {
+    "UNITED-CUP": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        "none"
+      ],
+      [
+        0,
+        "none"
+      ],
+      [
+        0,
+        "none"
+      ],
+      [
+        0,
+        "none"
+      ]
+    ]
+  },
   "messages": [
     "12:00  ROME SINGLES draw    \n       https://www.wtatennis.com/tournament/709/ROME/2025/draws\n\n",
     "12:00  ROME DOUBLES draw    \n       https://www.wtatennis.com/tournament/709/ROME/2025/draws\n\n",
@@ -82957,6 +82980,11 @@
       "2026-11-14"
     ]
   },
-  "torns": [],
-  "old_day": 27
+  "torns": [
+    [
+      "UNITED-CUP",
+      2084
+    ]
+  ],
+  "old_day": 28
 }
